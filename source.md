@@ -1,5 +1,17 @@
 # Source Tracker
 
-| ID | Reference | Type | Key finding | Used in | Accessed |
+# Source Tracker
+
+| ID | Reference | Type | Key finding | Section used in | Accessed |
 |----|-----------|------|-------------|---------|----------|
-| S1 | | | | | |
+| S1 | Cox SS, Connolly DJ, Peng X, Badran BW (2024). A comprehensive review of low-intensity focused ultrasound parameters and applications in neurologic and psychiatric disorders. *Neuromodulation*, 28(1):1–15. doi:10.1016/j.neurom.2024.07.008 | Review | TUS is the only non-invasive technique able to target deep brain structures; mechanism and optimal parameters unresolved; strong safety profile | 02 | 16/12/2026 |
+| S2 | Shanker V (2019). Essential tremor: diagnosis and management. *BMJ*, 366:l4485. doi:10.1136/bmj.l4485 | Review | ~1% prevalence (4–5% over 65); ~50% respond to propranolol; ~1 in 3 stop medication; MRgFUS causes ataxia in ~20% | 03 | 16/12/2026 |
+| S3 | Bancel T et al. (2024). Sustained reduction of essential tremor with low-power non-thermal transcranial focused ultrasound stimulations in humans. *Brain Stimulation*. PMID:38734066 | Clinical study | MR-guided low-power TUS reduced tremor in drug-resistant ET; millimetric targeting with skull correction | 02 | 16/12/2026 |
+| S4 | Riis TS, Losser AJ, Kassavetis P, Moretti P, Kubanek J (2024). Noninvasive modulation of essential tremor with focused ultrasonic waves. *J Neural Eng*, 21(1). doi:10.1088/1741-2552/ad27ef | Clinical study | Low-intensity TUS to VIM nearly abolished tremor in 2 of 3 patients | 02 | 16/12/2026 |
+| S5 | ISRCTN17201632. VIM-TUS-ET: Safety and target engagement of TUS of the VIM for essential tremor. Sponsor: NeuroHarmonics Ltd. doi:10.1186/ISRCTN17201632 | Trial registry | First-in-patient UK safety study of Meridian helmet device; n=10; UCL / National Hospital for Neurology | 02, 03 | 16/12/2026 |
+| S6 | Fishman PS (2017). Thalamotomy for essential tremor: FDA approval brings brain treatment with FUS to the clinic. *J Ther Ultrasound*, 5:19. doi:10.1186/s40349-017-0096-9 | Editorial | FDA approval of MRgFUS sets a regulatory precedent for ultrasound brain therapy in ET | 04, 08 | 16/12/2026 |
+| S7 | Zhang J et al. (2024). Treatment for essential tremor: a systematic review and Bayesian network meta-analysis of RCTs. *eClinicalMedicine*, 77:102889. doi:10.1016/j.eclinm.2024.102889 | Meta-analysis | DBS most effective; propranolol best-established drug; TMS and nerve stimulation not effective; evidence low quality | 03 | 16/12/2026 |
+| S8 | Louis ED, McCreary M (2021). How common is essential tremor? Update on the worldwide prevalence of essential tremor. *Tremor Other Hyperkinet Mov*, 11:28. doi:10.5334/tohm.632 | Meta-analysis | Pooled prevalence 1.33%; 5.79% aged ≥65; comparable to Alzheimer's in elders | 03 | 16/12/2026 |
+| S9 | Louis ED, Machado DG (2015). Tremor-related quality of life: a comparison of essential tremor vs. Parkinson's disease patients. *Parkinsonism Relat Disord*, 21(7):729–35. doi:10.1016/j.parkreldis.2015.04.019 | Cross-sectional study | ET quality of life worse than PD; 49% say tremor frequently disrupts writing | 03 | 16/12/2026 |
+| S10 | Pan MK, Kuo SH (2022). Essential tremor: clinical perspectives and pathophysiology. *J Neurol Sci*, 435:120198. doi:10.1016/j.jns.2022.120198 | Review | Unclear pathophysiology is the main barrier to new ET treatments; cerebellar oscillations central | 03 | 16/12/2026 |
+| S11 | Holtbernd F, Shah NJ (2021). Imaging the pathophysiology of essential tremor: a systematic review. *Front Neurol*, 12:680254. doi:10.3389/fneur.2021.680254 | Systematic review | Altered cerebello-thalamo-cortical connectivity; GABA involvement | 03 | 16/12/2026 |
