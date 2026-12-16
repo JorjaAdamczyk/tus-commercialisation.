@@ -13,7 +13,7 @@ treatment for essential tremor in the UK, and how it could enter the market.
 ## Contents
 1. Executive summary
 2. [What is TUS?](section/02-what-is-tus.md)
-3. Clinical need
+3. [Clinical need](section/03-clinical-need.md) 
 4. Competing treatments
 5. Clinical evidence
 6. Market and customers
