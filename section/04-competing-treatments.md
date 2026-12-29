@@ -21,9 +21,22 @@ propranolol and primidone are the only drugs supported by the highest level of e
 
 **Risks and limitations**
 
+Side effects are common and limit use:
+- **Propranolol:** fatigue, lightheadedness, slow heart rate and low blood pressure - unsuitable for people with asthsma, heart block or diabetes
+- **Primidone:** about 20% of patients react badly to the first dose, with nausea, vomiting and insteadiness lasting around 48 hours, ongoing sedation and potentially blood disorders requiring monitorig (Plumb & Bain, 2006)
+- **Benzodiazepines:** drowsiness, dependence and withdrawal symptoms
+- **Topiramate:** can cause acute eye problems, requiring eye checks
+- **Botulism toxin:** temporary muscle weakness and hoarseness and swallowing difficulty, for voice tremor
 
+Therefore, about 1/3 of patients stop their medication (Shanker, 2019), and overall only around 1/2 of patients treated with primidone both tolerate it and benefir from it (Plumb & Bain, 2006).
 
-Combination therapy -
+**Access**
+
+In the UK, treatment is usuallt started only when tremor causes functional difficulty or embarrassment (BMJ Best Practice, 2026). Oral medication is cheap, widely available and prescribed by general practicioners or by neurologists, making it the first step for almost all patients. Medications and monitoring costs around £3,700 per patient over five years (Jameel et al., 2022). Botulinum toxin is the exception, as it must be given by a trained neurologist and because its effects wear off within months, injections must be repeated every 3-4 months, making long-term treatment costly (Plumb & Bain, 2006). 
+
+**Combination therapy**
+
+When a single drug does not control tremor adequetly, propranolol and primidone can be combined. BEcause they act through different mechanisms (beta-adrenergic blockade and GABA-mediated inhibition), combining them has been reported to give greater benefit than either drug alone, without additional side effects. Other drugs, such as gabapentin, are sometimes added to first line treatment, but there is insufficient evidence to recommend them as adjunct therapy (Zesiewicz et al., 2011). Combination therapy can therefore extend the benefit of medication for some patients, but it also increases the number of tablets, the need for monitoring and the potential for side effects and drug interactions, particularly in older patients who may already take several medications. 
 
 ## 4.2 Deep brain stimulation (DBS)
 How it works / How well / Risks / Access
